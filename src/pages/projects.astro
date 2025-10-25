@@ -1,0 +1,146 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Projects - Corbin Fanning" description="Software projects by Corbin Fanning">
+  <article>
+    <h1>Projects</h1>
+
+    <p class="intro">
+      Here are some of the projects I've worked on. Each represents a unique challenge
+      and learning opportunity.
+    </p>
+
+    <div class="projects-grid">
+      <div class="project-card">
+        <h2>Project Name</h2>
+        <p class="description">
+          Brief description of what this project does and the technologies used.
+        </p>
+        <div class="tech-stack">
+          <span class="tech">Technology</span>
+          <span class="tech">Technology</span>
+        </div>
+        <div class="links">
+          <a href="#" class="project-link">View Project →</a>
+          <a href="#" class="project-link">GitHub →</a>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <h2>Another Project</h2>
+        <p class="description">
+          Brief description of what this project does and the technologies used.
+        </p>
+        <div class="tech-stack">
+          <span class="tech">Technology</span>
+          <span class="tech">Technology</span>
+        </div>
+        <div class="links">
+          <a href="#" class="project-link">View Project →</a>
+          <a href="#" class="project-link">GitHub →</a>
+        </div>
+      </div>
+    </div>
+
+    <p class="note">
+      Add your projects by editing <code>src/pages/projects.astro</code>
+    </p>
+  </article>
+</Layout>
+
+<style>
+  article {
+    line-height: 1.6;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--color-accent);
+  }
+
+  .intro {
+    font-size: 1.125rem;
+    margin-bottom: 3rem;
+    color: #6b7280;
+  }
+
+  .projects-grid {
+    display: grid;
+    gap: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .project-card {
+    border: 1px solid var(--color-border);
+    border-radius: 0.5rem;
+    padding: 2rem;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  }
+
+  .project-card h2 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+  }
+
+  .description {
+    margin-bottom: 1.5rem;
+    color: #6b7280;
+  }
+
+  .tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1.5rem;
+  }
+
+  .tech {
+    background-color: var(--color-border);
+    padding: 0.25rem 0.75rem;
+    border-radius: 0.25rem;
+    font-size: 0.875rem;
+  }
+
+  .links {
+    display: flex;
+    gap: 1.5rem;
+  }
+
+  .project-link {
+    color: var(--color-accent);
+    text-decoration: none;
+    font-weight: 500;
+  }
+
+  .project-link:hover {
+    text-decoration: underline;
+  }
+
+  .note {
+    margin-top: 3rem;
+    padding: 1rem;
+    background-color: var(--color-border);
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+  }
+
+  code {
+    background-color: rgba(0, 0, 0, 0.1);
+    padding: 0.2rem 0.4rem;
+    border-radius: 0.25rem;
+    font-family: monospace;
+  }
+
+  @media (min-width: 768px) {
+    .projects-grid {
+      grid-template-columns: repeat(2, 1fr);
+    }
+  }
+</style>

@@ -1,0 +1,80 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="About - Corbin Fanning">
+  <article>
+    <h1>Hi, I'm Corbin Fanning</h1>
+
+    <section class="intro">
+      <p>
+        Welcome to my personal website. I'm a software developer passionate about building
+        elegant solutions to complex problems.
+      </p>
+    </section>
+
+    <section>
+      <h2>About Me</h2>
+      <p>
+        This is your about section. Share your story, background, and what you're passionate about.
+      </p>
+      <p>
+        You can edit this content in <code>src/pages/index.astro</code>
+      </p>
+    </section>
+
+    <section>
+      <h2>What I Do</h2>
+      <ul>
+        <li>Software Development</li>
+        <li>Web Development</li>
+        <li>Problem Solving</li>
+      </ul>
+    </section>
+  </article>
+</Layout>
+
+<style>
+  article {
+    line-height: 1.6;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: var(--color-accent);
+  }
+
+  h2 {
+    font-size: 1.75rem;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+  }
+
+  .intro {
+    font-size: 1.25rem;
+    margin-bottom: 3rem;
+    color: #6b7280;
+  }
+
+  section {
+    margin-bottom: 2rem;
+  }
+
+  ul {
+    margin-left: 1.5rem;
+    margin-top: 0.5rem;
+  }
+
+  li {
+    margin-bottom: 0.5rem;
+  }
+
+  code {
+    background-color: var(--color-border);
+    padding: 0.2rem 0.4rem;
+    border-radius: 0.25rem;
+    font-family: monospace;
+    font-size: 0.9em;
+  }
+</style>
