@@ -1,30 +1,54 @@
-#Navbar
-==============
-This navigation bar is being developed to be used as a replacement for the current navigation bar 
-that is being implemented at Texas A&M [College of Architecture](http://www.arch.tamu.edu/ "College of Architecture") homepage. 
+# corbinfanning.com
 
+Personal website for Corbin Fanning - built with [Astro](https://astro.build).
 
-##Objectives
+## Features
 
-1. Follow design specifications set forth by COA ITS Director	
-2. Design effective specificity into the style sheet to prevent inheritance issues that could arise when/if implemented onto COA website. 
-3. Adequately document HTML & CSS structure and code
-4. Make compatible with IE7, IE8, IE9, Firefox, Chrome, and Safari
-5. Allow for open source usage throughout the College of Architecture, the Texas A&M System, and other public outlets if needed.
+- **About Page**: Personal introduction and background
+- **Resume**: Professional experience and skills
+- **Blog**: Articles and thoughts on software development
+- **Projects**: Showcase of software projects
 
+## Development
 
-##Features 
+```bash
+# Install dependencies
+npm install
 
-+ Ajax call to update events list links in news drop down
-+ Ajax to update search form based on 
-	1. disable GO button until there is text input
-	2. change search function based on whether user is searching COA website, TAMU website, or BOTH
+# Start dev server
+npm run dev
 
-##Dependencies 
+# Build for production
+npm run build
 
-+ jQuery 1.2.6 or higher
-+ Twitter Bootstrap CSS & js Framework
+# Preview production build
+npm run preview
+```
 
-##Authors
+## Deployment
 
-[Corbin Fanning](http://www.twitter.com/corbinfanning/)
+This site automatically deploys to GitHub Pages when changes are pushed to the `main` branch.
+
+The site is available at [corbinfanning.com](https://corbinfanning.com).
+
+## Structure
+
+```
+/
+├── public/          # Static assets
+├── src/
+│   ├── layouts/     # Page layouts
+│   ├── pages/       # Routes (About, Resume, Blog, Projects)
+│   └── components/  # Reusable components
+└── package.json
+```
+
+## Built With
+
+- [Astro](https://astro.build) - Static site generator
+- GitHub Pages - Hosting
+- GitHub Actions - CI/CD
+
+## License
+
+© 2025 Corbin Fanning. All rights reserved.

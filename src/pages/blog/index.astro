@@ -1,0 +1,120 @@
+---
+import Layout from '../../layouts/Layout.astro';
+
+// In the future, this will list all blog posts from src/content/blog/
+const posts = [
+  {
+    title: 'Welcome to My Blog',
+    slug: 'welcome',
+    date: '2025-10-25',
+    excerpt: 'This is a placeholder for your first blog post.',
+  },
+];
+---
+
+<Layout title="Blog - Corbin Fanning" description="Articles and thoughts by Corbin Fanning">
+  <article>
+    <h1>Blog</h1>
+
+    <p class="intro">
+      Thoughts, tutorials, and insights on software development and technology.
+    </p>
+
+    <div class="posts-list">
+      {posts.map((post) => (
+        <article class="post-card">
+          <time datetime={post.date}>{new Date(post.date).toLocaleDateString('en-US', {
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric'
+          })}</time>
+          <h2>
+            <a href={`/blog/${post.slug}`}>{post.title}</a>
+          </h2>
+          <p class="excerpt">{post.excerpt}</p>
+        </article>
+      ))}
+    </div>
+
+    <p class="note">
+      To add blog posts, create <code>.md</code> or <code>.mdx</code> files in <code>src/pages/blog/</code>
+      or set up content collections in <code>src/content/blog/</code>
+    </p>
+  </article>
+</Layout>
+
+<style>
+  article {
+    line-height: 1.6;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+    margin-bottom: 1.5rem;
+    color: var(--color-accent);
+  }
+
+  .intro {
+    font-size: 1.125rem;
+    margin-bottom: 3rem;
+    color: #6b7280;
+  }
+
+  .posts-list {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    margin-bottom: 2rem;
+  }
+
+  .post-card {
+    padding-bottom: 2rem;
+    border-bottom: 1px solid var(--color-border);
+  }
+
+  .post-card:last-child {
+    border-bottom: none;
+  }
+
+  time {
+    display: block;
+    font-size: 0.875rem;
+    color: #6b7280;
+    margin-bottom: 0.5rem;
+  }
+
+  h2 {
+    font-size: 1.75rem;
+    margin-bottom: 0.75rem;
+  }
+
+  h2 a {
+    color: var(--color-text);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  h2 a:hover {
+    color: var(--color-accent);
+  }
+
+  .excerpt {
+    color: #6b7280;
+    line-height: 1.6;
+  }
+
+  .note {
+    margin-top: 3rem;
+    padding: 1rem;
+    background-color: var(--color-border);
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+  }
+
+  code {
+    background-color: rgba(0, 0, 0, 0.1);
+    padding: 0.2rem 0.4rem;
+    border-radius: 0.25rem;
+    font-family: monospace;
+  }
+</style>

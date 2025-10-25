@@ -1,0 +1,119 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout title="Resume - Corbin Fanning" description="Corbin Fanning's resume and work experience">
+  <article>
+    <h1>Resume</h1>
+
+    <section>
+      <h2>Experience</h2>
+      <div class="job">
+        <h3>Your Job Title</h3>
+        <p class="company">Company Name | Start Date - End Date</p>
+        <ul>
+          <li>Responsibility or achievement</li>
+          <li>Responsibility or achievement</li>
+        </ul>
+      </div>
+    </section>
+
+    <section>
+      <h2>Education</h2>
+      <div class="education">
+        <h3>Degree Name</h3>
+        <p class="institution">Institution Name | Graduation Year</p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Skills</h2>
+      <div class="skills">
+        <span class="skill">JavaScript</span>
+        <span class="skill">TypeScript</span>
+        <span class="skill">React</span>
+        <span class="skill">Node.js</span>
+      </div>
+    </section>
+
+    <p class="note">
+      Edit your resume content in <code>src/pages/resume.astro</code>
+    </p>
+  </article>
+</Layout>
+
+<style>
+  article {
+    line-height: 1.6;
+  }
+
+  h1 {
+    font-size: 2.5rem;
+    margin-bottom: 2rem;
+    color: var(--color-accent);
+  }
+
+  h2 {
+    font-size: 1.75rem;
+    margin-top: 2.5rem;
+    margin-bottom: 1.5rem;
+    border-bottom: 2px solid var(--color-border);
+    padding-bottom: 0.5rem;
+  }
+
+  section {
+    margin-bottom: 2rem;
+  }
+
+  .job, .education {
+    margin-bottom: 2rem;
+  }
+
+  h3 {
+    font-size: 1.25rem;
+    margin-bottom: 0.5rem;
+  }
+
+  .company, .institution {
+    color: #6b7280;
+    font-style: italic;
+    margin-bottom: 0.75rem;
+  }
+
+  ul {
+    margin-left: 1.5rem;
+    margin-top: 0.5rem;
+  }
+
+  li {
+    margin-bottom: 0.5rem;
+  }
+
+  .skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+  }
+
+  .skill {
+    background-color: var(--color-border);
+    padding: 0.5rem 1rem;
+    border-radius: 0.375rem;
+    font-size: 0.875rem;
+  }
+
+  .note {
+    margin-top: 3rem;
+    padding: 1rem;
+    background-color: var(--color-border);
+    border-radius: 0.5rem;
+    font-size: 0.875rem;
+  }
+
+  code {
+    background-color: rgba(0, 0, 0, 0.1);
+    padding: 0.2rem 0.4rem;
+    border-radius: 0.25rem;
+    font-family: monospace;
+  }
+</style>
